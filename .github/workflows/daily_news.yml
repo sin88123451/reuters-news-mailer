@@ -2,7 +2,7 @@ name: Reuters Daily News Mailer
 
 on:
   schedule:
-    - cron: "23 20 * * *"   # 毎日 20:23 UTC = 翌朝 05:23 JST
+    - cron: "30 14 * * *"   # 毎日 14:30 UTC = 23:30 JST（約8時間遅延で7:30 JST着見込み）
   workflow_dispatch:
 
 jobs:
