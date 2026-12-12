@@ -1,9 +1,7 @@
 name: Reuters Daily News Mailer
 
 on:
-  schedule:
-    - cron: "30 14 * * *"   # 毎日 14:30 UTC = 23:30 JST（約8時間遅延で7:30 JST着見込み）
-  workflow_dispatch:
+  workflow_dispatch:  # ローカル実行に移行のためスケジュール無効化（手動実行のみ）
 
 jobs:
   send-news:
